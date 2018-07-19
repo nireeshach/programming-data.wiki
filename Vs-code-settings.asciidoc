@@ -63,3 +63,10 @@ User Settings Json
 
 
 crtl+shift+p to select interpreter
+
+activate venv: source .venv/bin/activate
+install pylint
+install black
+extensions: onedarkpro
+            vs code icon
+
