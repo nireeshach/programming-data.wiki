@@ -1,0 +1,52 @@
+Json settings
+
+---------------------------------------------------------------
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: TokenizationScript",
+            "type": "python",
+            "request": "launch",
+            "pythonPath": "${config:python.pythonPath}",
+            "program": "${workspaceFolder}/ingredientsresearch/cleansing_ingredients/tokenize_ingredients.py",
+            "args": [
+                "-t",
+            ],
+            "cwd": "${workspaceRoot}",
+            "env": {},
+            "envFile": "${workspaceRoot}/.venv",
+            "debugOptions": [
+                "RedirectOutput"
+            ]
+        },
+        {
+            "name": "Python: Current File",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}"
+        },
+        {
+            "name": "Python: Django",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/ingredientsresearch/manage.py",
+            "args": [
+                "runserver",
+                "0.0.0.0:8000",
+                "--noreload",
+                "--nothreading"
+            ],
+            "debugOptions": [
+                "RedirectOutput",
+                "Django"
+            ],
+            "console": "none",
+            "env": {},
+            "envFile": "${workspaceRoot}/.venv",
+        },
+    ]
+}
