@@ -1,0 +1,11 @@
+
+Falsk is lightweight comapre to Django
+
+for small web app it is suitable
+
+http://flask.pocoo.org/docs/1.0/patterns/streaming/
+
+pip install flask
+
+create venv file
+open folder with Vscode
