@@ -1,0 +1,17 @@
+HTML tags:
+
+---------------------------------------------------------------------
+
+<h1> heading
+<p> paragraph tag
+<a> hyperlink
+<img> image link
+<ul> unordered list
+<li> list tag
+<ol> ordered list
+<form> form tag
+<label> label tag 
+<input> to give input form
+<br> to give break
+<div>
+<textarea>
