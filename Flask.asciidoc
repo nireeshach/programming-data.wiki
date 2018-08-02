@@ -1,5 +1,5 @@
 
-Falsk is lightweight comapre to Django
+Flask is lightweight comapre to Django
 
 for small web app it is suitable
 
