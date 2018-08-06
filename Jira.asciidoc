@@ -1,0 +1,88 @@
+Jira Information
+________________________________________________________
+
+JIRA:
+
+
+JIRA is a tool developed by Australian Company Atlassian. It is used for bug tracking, issue tracking, and project management. The name "JIRA" is actually inherited from the Japanese word "Gojira" which means "Godzilla".
+
+The basic use of this tool is to track issue and bugs related to your software and Mobile apps. It is also used for project management. The JIRA dashboard consists of many useful functions and features which make handling of issues easy. Some of the key features are listed below. Let's learn JIRA Defect and Project tracking software with this Training Course.
+
+
+
+
+Software development planning tool
+
+it mainly uses to planning, tracking , releasing and reporting
+
+prioritization of issues
+
+Kanban boards
+Flexible kanban boards give your team full visibility into what’s next so you can continuously deliver maximum output in minimal cycle time.
+
+
+JIRA issue would track bug or issue that underlies the project. Once you have imported project then you can create issues.     
+
+Under Issues, you will find other useful features like
+
+Issue Types
+Workflow's
+Screens
+Fields
+Issue Attributes
+
+
+Many Scrum teams also use Kanban as a visual process and project management tool. While some teams prefer to use only Scrum because of its prescriptive nature (there is less ambiguity), many Scrum teams have adopted select principles of Kanban that are useful in adding an extra layer of visibility to their projects. When choosing between Kanban or Scrum, the individual distinction doesn’t always have to be made because Kanban and Scrum can go hand-in-hand.
+
+
+
+The question of which work method(s) works best isn’t easy, however many Scrum and non-Scrum teams have adopted the Kanban method as a way to visualize their work.
+
+
+kanban:
+
+Roles & Responsibilities	
+
+There are no pre-defined roles for a team. Although there may still be a Project Manager, the team is encouraged to collaborate and chip in when any one person becomes overwhelmed.
+
+Due Dates / Delivery Timelines	
+
+Products and processes are delivered continuously on an as-needed basis (with due dates determined by the business as needed).	
+
+Delegation & Prioritization	
+
+Uses a “pull system,” or a systematic workflow that allows team members to only “pull” new tasks once the previous task is complete.
+
+Modifications / Changes
+
+Allows for changes to be made to a project mid-stream, allowing for iterations and continuous improvement prior to the completion of a project.
+	
+
+Measurement of Productivity
+
+Measures production using “cycle time,” or the amount of time it takes to complete one full piece of a project from beginning to end.
+
+Best Applications	
+
+Best for projects with widely-varying priorities.		
+
+
+
+
+
+
+
+https://www.guru99.com/jira-tutorial-a-complete-guide-for-beginners.html
+
+https://leankit.com/learn/kanban/kanban-vs-scrum/
+
+
+
+
+
+
+
+
+
+
+
