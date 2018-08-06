@@ -8,6 +8,29 @@ JIRA is a tool developed by Australian Company Atlassian. It is used for bug tra
 
 The basic use of this tool is to track issue and bugs related to your software and Mobile apps. It is also used for project management. The JIRA dashboard consists of many useful functions and features which make handling of issues easy. Some of the key features are listed below. Let's learn JIRA Defect and Project tracking software with this Training Course.
 
+JIRA Agile
+Agile or Scrum method is generally used by development teams who follows a roadmap of planned features for upcoming versions of their product. Agile follows the same roadmaps to track their issues as in other JIRA methods To do -> In Progress -> Done , as shown in the screen shot below, we have one issue in To do and the second issue in In Progress. Once the issue in In Progress will be resolved, it will move to Done status and in the same way the issue in To do will move to the next stage In Progress.
+
+JIRA Tutorial: A Complete Guide for Beginners
+
+Creating issue in Agile
+To create agile issue, go to main menu under Agile tab, click on "Getting Started", when you click on it, it will ask to create new board for the issues for Scrum or Kanban. You can choose your option as per your requirement, here we have selected Scrum method.
+
+JIRA Tutorial: A Complete Guide for Beginners
+
+How to create an Epic in Agile
+JIRA Tutorial: A Complete Guide for Beginners
+
+In JIRA Agile, an epic is simply an issue type. The epic captures a large body of work. It is a large user story which can be broken down into a number of small stories. To complete an epic, it may take several sprints. You can either create a new epic in agile or either use the issue you have created in normal JIRA board. Likewise, you can also create a story for agile scrum.
+
+Plan Mode in Agile:
+
+Plan mode displays all the user stories created for the project. You can use the left-hand side menu to decide the basis on which the issues need to be displayed. While on the right-hand side menu clicking on the issue, you can create subtasks, logwork, etc.
+
+Work Mode in Agile
+
+It will display the active sprint information. All the issues or users stories will be displayed into three categories as shown in the screen shot below To do, In Progress and Done to show the progress of the project or issues.
+
 
 
 
