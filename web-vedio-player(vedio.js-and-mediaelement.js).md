@@ -1,0 +1,6 @@
+web vedio player(vedio.js and mediaelement.js)
+
+-------------------------------------------------------------------------------------------------------------------------
+
+links: https://gist.github.com/bobdenotter/5578624
+https://raw.githubusercontent.com/mediaelement/mediaelement/master/test/player.html
