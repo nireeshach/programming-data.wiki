@@ -7,7 +7,14 @@ https://raw.githubusercontent.com/mediaelement/mediaelement/master/test/player.h
 
 http://www.herve.name/research/nherve_amalia_js.pdf
 https://support.brightcove.com/overview-components
+https://docs.videojs.com/docs/api/player.html
 
 to display time on current page:
 
 http://www.developphp.com/video/JavaScript/Video-Duration-and-Current-Play-Time-Programming-Tutorial
+to display total time:
+https://github.com/cconcolato/video-js/blob/master/docs/api.md
+https://stackoverflow.com/questions/16311830/using-the-video-js-api-duration-call-returns-0-while-video-is-much-longer
+
+https://stackoverflow.com/questions/31470715/videojs-display-current-time-in-minutes-and-seconds-instead-of-microseconds
+https://codepen.io/anon/pen/mJjRRK
