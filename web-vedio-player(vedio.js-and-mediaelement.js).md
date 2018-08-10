@@ -23,3 +23,8 @@ https://codepen.io/anon/pen/mJjRRK
 to call an endpoint from webpage:
 
 https://idratherbewriting.com/learnapidoc/docapis_access_json_values.html
+
+
+**brief description about skin of videojs:**
+
+https://support.brightcove.com/customizing-player-appearance
