@@ -18,3 +18,8 @@ https://stackoverflow.com/questions/16311830/using-the-video-js-api-duration-cal
 
 https://stackoverflow.com/questions/31470715/videojs-display-current-time-in-minutes-and-seconds-instead-of-microseconds
 https://codepen.io/anon/pen/mJjRRK
+
+
+to call an endpoint from webpage:
+
+https://idratherbewriting.com/learnapidoc/docapis_access_json_values.html
