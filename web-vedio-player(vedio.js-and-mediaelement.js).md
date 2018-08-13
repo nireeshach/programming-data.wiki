@@ -28,3 +28,7 @@ https://idratherbewriting.com/learnapidoc/docapis_access_json_values.html
 **brief description about skin of videojs:**
 
 https://support.brightcove.com/customizing-player-appearance
+
+
+webdesign for video:
+https://webdesign.tutsplus.com/tutorials/how-to-create-a-sticky-floating-video-on-page-scroll--cms-28342
