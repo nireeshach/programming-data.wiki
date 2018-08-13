@@ -32,3 +32,7 @@ https://support.brightcove.com/customizing-player-appearance
 
 webdesign for video:
 https://webdesign.tutsplus.com/tutorials/how-to-create-a-sticky-floating-video-on-page-scroll--cms-28342
+
+to get video and text side by side:
+
+https://stackoverflow.com/questions/48022929/html-how-to-align-my-video-on-right-and-place-text-on-the-left
