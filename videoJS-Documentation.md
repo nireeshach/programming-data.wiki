@@ -64,3 +64,8 @@ Links all the requirement files to the HTML
     <script src="/path/bower_components/gasparesganga-jquery-loading-overlay/dist/loadingoverlay.js"></script>
     <script src="/path/videojs/bower_components/gasparesganga-jqu
 
+AJax call:
+displaying Json data - 
+
+https://dzone.com/articles/style-or-format-json-data-in-jquery
+https://www.w3schools.com/js/tryit.asp?filename=tryjson_stringify_date
