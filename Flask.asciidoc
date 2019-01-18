@@ -9,3 +9,7 @@ pip install flask
 
 create venv file
 open folder with Vscode
+
+flask migrate information link:
+
+https://flask-migrate.readthedocs.io/en/latest/
